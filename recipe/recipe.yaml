@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.11"
-  version: "0.0.3"
+  version: "0.0.4"
 
 package:
   name: ramp-coreoperator
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/ramp-coreoperator/ramp_coreoperator-${{ version }}.tar.gz
-  sha256: 5feb50ac80491f9d03f12bf1f562c3b5b697ef173dc6f9f36133725415aad5d2
+  sha256: 6091691c93f4779de4976400875d7f91c05f978c84739a42569c6b86add35b25
 
 build:
   number: 0
@@ -37,7 +37,7 @@ tests:
       imports:
         - coreoperator
       pip_check: true
-      python_version: 
+      python_version:
         - ${{ python_min }}.*
         - "*"
 
